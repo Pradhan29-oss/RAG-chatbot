@@ -1,0 +1,27 @@
+# Production Runtime Dependencies (FastAPI + RAG Pipeline)
+fastapi
+uvicorn
+pydantic
+python-dotenv
+python-multipart
+
+# LangChain & Retrieval
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-classic
+langchain-chroma==1.2.0
+chromadb
+rank-bm25==0.2.2
+flashrank==0.2.10
+huggingface-hub>=2.4.0
+
+# LLM & Embedding Providers
+langchain-groq
+groq
+langchain-mistralai
+mistralai
+
+# PDF Parsing
+pypdf
